@@ -1,0 +1,14 @@
+C:\Users\Alumno\Desktop\clase4_Roberto\bin\Debug\net9.0\clase4_Roberto.exe
+C:\Users\Alumno\Desktop\clase4_Roberto\bin\Debug\net9.0\clase4_Roberto.deps.json
+C:\Users\Alumno\Desktop\clase4_Roberto\bin\Debug\net9.0\clase4_Roberto.runtimeconfig.json
+C:\Users\Alumno\Desktop\clase4_Roberto\bin\Debug\net9.0\clase4_Roberto.dll
+C:\Users\Alumno\Desktop\clase4_Roberto\bin\Debug\net9.0\clase4_Roberto.pdb
+C:\Users\Alumno\Desktop\clase4_Roberto\obj\Debug\net9.0\clase4_Roberto.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Alumno\Desktop\clase4_Roberto\obj\Debug\net9.0\clase4_Roberto.AssemblyInfoInputs.cache
+C:\Users\Alumno\Desktop\clase4_Roberto\obj\Debug\net9.0\clase4_Roberto.AssemblyInfo.cs
+C:\Users\Alumno\Desktop\clase4_Roberto\obj\Debug\net9.0\clase4_Roberto.csproj.CoreCompileInputs.cache
+C:\Users\Alumno\Desktop\clase4_Roberto\obj\Debug\net9.0\clase4_Roberto.dll
+C:\Users\Alumno\Desktop\clase4_Roberto\obj\Debug\net9.0\refint\clase4_Roberto.dll
+C:\Users\Alumno\Desktop\clase4_Roberto\obj\Debug\net9.0\clase4_Roberto.pdb
+C:\Users\Alumno\Desktop\clase4_Roberto\obj\Debug\net9.0\clase4_Roberto.genruntimeconfig.cache
+C:\Users\Alumno\Desktop\clase4_Roberto\obj\Debug\net9.0\ref\clase4_Roberto.dll
